@@ -1,0 +1,4 @@
+class,best_by_AIC,best_by_test,consistent
+ARIMA,"ARIMA(0,1,0)","ARIMA(0,2,2)",False
+GARCH,"GARCH(4,4)","GARCH(2,0)",False
+ARIMA-GARCH,"ARIMA-GARCH(0,2,2)+GARCH(2,0)","ARIMA-GARCH(0,2,2)+GARCH(2,0)",True
